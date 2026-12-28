@@ -127,12 +127,3 @@ Then open <http://127.0.0.1:5000/>. You can also open `app.py` in Spyder and run
 - Encode symptoms as separate yes/no features
 - Add server-side input validation
 
-## Team
-
-Batch C15, B.Tech Computer Science and Engineering, Geethanjali College of Engineering and Technology (2024–2025)
-
-- Mandadi Harshitha Reddy
-- Banala Prabhakar
-- Nadimpally Vaishnavi Devi
-
-**Guide:** Mr. P. Krishna Rao, Assistant Professor
