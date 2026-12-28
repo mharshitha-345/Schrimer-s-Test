@@ -112,13 +112,6 @@ Then open <http://127.0.0.1:5000/>. You can also open `app.py` in Spyder and run
 3. For the two symptom questions, enter the option numbers without separators (for example, `135`).
 4. Click **Predict** to see the four estimated values.
 
-## Known Issues
-
-- **One input is wrong.** The model expects `Complaintsfrequency`, but the form does not ask for it. `app.py` sends `frequencyofcomplaints` a second time in its place.
-- **Training data is incomplete.** The notebook reads `digital-eye.csv`, which includes `Complaintsfrequency`. The `digital-eye(ori).csv` file does not, so it cannot reproduce the saved model.
-- **Data needs cleaning.** Some columns contain out-of-range values, such as a `Nature` value of 12 where the form offers 1 or 2.
-- **Symptom encoding is fragile.** Lists such as `135` are treated as a single number, and non-numeric input causes an error.
-
 ## Future Improvements
 
 - Add cross-validation and hyperparameter tuning
